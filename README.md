@@ -2,7 +2,7 @@
 
 공장 안에서 자재를 운반하고, 작업대 높이에 맞춰 적재 위치를 조절하기 위해 이동형 로봇과 리프트를 결합한 4인 팀 캡스톤입니다. 팀은 ROS 2 주행, 리프트, 작업자 조작 화면을 하나의 시제품에 통합했습니다.
 
-[팀 시연 영상](https://www.youtube.com/watch?v=TZNeZHwiGjE) · [박지호의 구현 근거](#amr-personal-contribution) · [구성별 코드](#amr-source-map) · [개발환경 기록](#amr-development)
+[팀 시연 영상](https://www.youtube.com/watch?v=TZNeZHwiGjE) · [리프트 조작 화면과 통신](#amr-personal-contribution) · [구성별 코드](#amr-source-map) · [개발환경 기록](#amr-development)
 
 ## 팀 프로젝트
 
@@ -19,7 +19,7 @@
 
 <a name="amr-personal-contribution"></a>
 
-## 박지호의 구현 근거: 리프트 조작 화면과 통신
+## 리프트 조작 화면과 통신
 
 기존 PyQt 조작 화면에서 리프트 명령을 보내고 장치 상태를 확인하는 부분을 개선했습니다. 시리얼 초기화와 명령 처리를 정리하고, 장치 상태를 별도 스레드에서 읽으며 연결·전송 오류를 기록하도록 변경했습니다.
 
